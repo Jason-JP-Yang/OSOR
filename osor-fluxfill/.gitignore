@@ -1,0 +1,22 @@
+# Results kept in the repository (everything else under outputs/ stays ignored by the
+# root .gitignore rule "outputs/"): the example's result images and alpha mattes of each
+# runtime, the five resource-usage reports and the cross-runtime comparison.
+!outputs/
+outputs/*
+!outputs/example_case01/
+outputs/example_case01/*
+!outputs/example_case01/comparison.png
+!outputs/example_case01/comparison.csv
+!outputs/example_case01/baseline/
+!outputs/example_case01/fast_v3/
+!outputs/example_case01/portable_final/
+!outputs/example_case01/portable_cpu/
+outputs/example_case01/portable_final/dump/
+!outputs/example_case01/perf_origin/
+!outputs/example_case01/perf_baseline/
+!outputs/example_case01/perf_fast_v3/
+!outputs/example_case01/perf_portable_vk/
+!outputs/example_case01/perf_portable_cpu/
+outputs/example_case01/perf_*/samples.csv
+outputs/example_case01/perf_*/nvsmi.csv
+outputs/example_case01/perf_*/log.txt

@@ -1,0 +1,7 @@
+phase,duration_s,cpu_sys_avg_peak_pct,proc_cores_avg_peak,proc_ram_peak_ws_private_gb,sys_ram_peak_gb,disk_active_avg_peak_pct,gpu_3d_avg_peak_pct,vram_peak_gpu_process_gb
+Python start + torch import (weight reads start at once),1.496,18 / 48,1.06 / 7.03,3.29 / 4.34,16.93,43 / 100,0 / 1,1.32 / 0.00 / 0.07
+CUDA init + head weights to GPU,0.103,12 / 12,0.99 / 0.99,3.39 / 4.54,17.02,2 / 2,0 / 0,1.39 / 0.09 / 0.14
+VAE encode + input upload,0.563,18 / 42,1.41 / 2.99,3.91 / 10.81,17.54,4 / 20,41 / 100,7.15 / 5.84 / 3.15
+DiT: 57 blocks streamed from RAM,3.431,11 / 35,1.18 / 2.66,4.09 / 11.04,17.73,50 / 100,79 / 100,7.15 / 5.85 / 3.15
+VAE decode + postprocess,0.349,12 / 21,1.12 / 1.68,1.41 / 11.04,15.03,4 / 18,90 / 100,7.14 / 5.84 / 0.15
+Save + exit (OS process teardown),0.307,13 / 31,0.81 / 1.01,1.18 / 7.02,14.80,5 / 8,19 / 68,6.03 / 4.73 / 0.15

@@ -26,7 +26,7 @@ batch:
 
 model:
   base_model_type: flux_fill
-  flux_base: /path/to/flux-fill-dev
+  flux_base: pretrained_weights/flux-fill-dev
 
   fixed_prompt: "Remove the instance of object"
   prompt_embeds_path: "pretrained_weights/fixed_prompt_embeds.pt"

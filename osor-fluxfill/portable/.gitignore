@@ -1,0 +1,4 @@
+# downloaded inputs (see README.md, Build), build tree and the assembled portable folder
+third_party/
+build/
+dist/

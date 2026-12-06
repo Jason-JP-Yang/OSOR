@@ -1,0 +1,6 @@
+runtime,launch_to_exit_s,failed,inference_s,proc_ws_peak_gb,proc_private_peak_gb,sys_ram_peak_gb,vram_process_peak_gb,shared_gpu_mem_peak_gb,result_vs_baseline,alpha_vs_baseline
+Origin,43.59,True,,18.06,35.12,31.74,7.33,15.42,no output,no output
+Baseline,22.31,False,5.26,13.16,21.18,27.78,6.02,0.13,reference,reference
+Fast (CUDA),6.25,False,4.34,4.09,11.04,17.73,5.85,3.08,identical,identical
+Portable (Vulkan),6.15,False,5.61,4.06,6.81,19.52,3.71,0.02,PSNR 47.1 dB,PSNR 48.3 dB
+Portable (CPU),113.40,False,112.41,4.35,4.54,20.41,0.00,0.02,PSNR 42.3 dB,PSNR 39.1 dB

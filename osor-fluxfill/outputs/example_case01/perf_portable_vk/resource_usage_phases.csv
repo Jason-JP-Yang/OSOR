@@ -1,0 +1,7 @@
+phase,duration_s,cpu_sys_avg_peak_pct,proc_cores_avg_peak,proc_ram_peak_ws_private_gb,sys_ram_peak_gb,disk_active_avg_peak_pct,gpu_3d_avg_peak_pct,vram_peak_gpu_process_gb
+Launch + ggml backends (weight reads start),0.184,14 / 30,0.80 / 1.00,0.15 / 3.06,14.96,10 / 31,0 / 0,1.68 / 0.00 / 0.08
+Inputs + head weights to GPU,0.237,11 / 18,0.94 / 1.66,1.19 / 3.64,16.17,93 / 95,2 / 6,2.25 / 0.57 / 0.09
+"VAE encode (DiT set-up, block uploads overlap)",1.169,17 / 56,1.42 / 3.15,4.06 / 6.81,19.52,69 / 100,14 / 91,5.38 / 3.71 / 0.09
+DiT: 57 blocks streamed from disk,3.453,14 / 51,0.98 / 1.68,3.06 / 6.13,17.94,51 / 100,62 / 100,4.59 / 2.94 / 0.09
+VAE decode + readback,0.988,16 / 38,0.27 / 1.33,3.06 / 6.04,17.84,3 / 42,41 / 100,3.85 / 2.20 / 0.10
+"Resize, save + exit",0.122,14 / 15,0.67 / 1.33,0.11 / 0.34,14.89,0 / 0,0 / 1,1.66 / 0.01 / 0.10

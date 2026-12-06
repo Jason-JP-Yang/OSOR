@@ -27,6 +27,8 @@ checkpoints/
 demo/
 example/
 example_random*/
+# ...but keep the bundled example inputs
+!assets/example/
 
 # Local release-card drafts
 cards/

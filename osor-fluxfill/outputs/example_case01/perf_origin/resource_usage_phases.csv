@@ -1,0 +1,6 @@
+phase,duration_s,cpu_sys_avg_peak_pct,proc_cores_avg_peak,proc_ram_peak_ws_private_gb,sys_ram_peak_gb,disk_active_avg_peak_pct,gpu_3d_avg_peak_pct,vram_peak_gpu_process_gb
+Python start + imports,8.359,14 / 100,0.83 / 3.02,0.54 / 2.22,15.28,10 / 61,0 / 1,1.60 / 0.00 / 0.08
+Load VAE + scheduler (VAE to GPU),0.317,12 / 29,1.48 / 3.01,0.96 / 2.82,15.61,48 / 91,2 / 8,1.63 / 0.09 / 0.14
+Build FLUX bf16 + LoRA (weights memory-mapped),1.735,17 / 48,1.12 / 7.12,1.27 / 25.52,15.90,11 / 80,3 / 82,1.79 / 0.26 / 0.14
+.to('cuda'): bf16 weights into VRAM + shared RAM,30.346,18 / 100,0.73 / 2.53,18.06 / 35.12,31.74,43 / 100,21 / 100,7.74 / 7.33 / 15.49
+"CUDA out of memory, exit",2.837,14 / 43,0.53 / 1.35,12.95 / 28.84,28.90,38 / 100,1 / 38,7.72 / 7.21 / 15.50
